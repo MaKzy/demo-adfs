@@ -1,0 +1,9 @@
+{
+	"name": "olist-ecomm-data-factory-makz",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "cbc75357-336e-4b0e-a248-681c8f21115d",
+		"tenantId": "7519f747-0b1b-42f3-a872-b6216e745839"
+	}
+}
